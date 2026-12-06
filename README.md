@@ -247,6 +247,8 @@ Vercel was chosen because:
 
 ---
 
+Individual Contributor/s https://github.com/hassanameerahmad – Contributed to the development of this project.
+
 ## License
 
 MIT
